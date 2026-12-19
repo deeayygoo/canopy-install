@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/olive-canopy-banner-dark.svg" alt="OLIVE Canopy" width="100%">
+  <img src="assets/canopy-banner-silver-dark.svg" alt="Canopy" width="100%">
 </p>
 
 <h1 align="center">Canopy by OLIVE</h1>
